@@ -153,9 +153,7 @@ if (window.JOS && typeof window.JOS.registerVersion == 'function') {
           "rc('masterConfig.featureControl.enableBureauFlow')"
         ]
       },
-      "skipConsentLenderList": [
-        "TVS"
-      ],
+      
       "isLastNameMandatory": true
     },
     "masterConfig": {
