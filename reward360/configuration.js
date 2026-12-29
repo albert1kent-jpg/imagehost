@@ -41,6 +41,9 @@ if (window.JOS && typeof window.JOS.registerVersion == 'function') {
           "masterConfig.themes.Colors.primaryColor"
         ]
       },
+		illustration: {
+    primaryColor: { "#ref": ["masterConfig.themes.Colors.primaryColor"] },
+  },
       "secondaryColor": {
         "#ref": [
           "masterConfig.themes.Colors.secondaryColor"
