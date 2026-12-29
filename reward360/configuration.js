@@ -71,6 +71,9 @@ if (window.JOS && typeof window.JOS.registerVersion == 'function') {
           "masterConfig.components.strings.onboardingScreenLenderImages"
         ]
       },
+		"skipConsentLenderList": [
+        "TVS"
+      ],
       "otpVersion": {
         "#js-expr": [
           "rc('masterConfig.components.otp.type')"
